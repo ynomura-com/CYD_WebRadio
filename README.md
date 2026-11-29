@@ -146,3 +146,7 @@ radio-browser から候補を探し、MP3 / AAC (LC) の http ストリームだ
 らに音質を上げたい場合
 内蔵DAC (8bit) とアンプの限界があるため、根本的な改善には外付けのI2S DAC/アンプ (MAX98357A など) が必要。
 `config.h` の `AUDIO_OUT_I2S` を 1 にし、`I2S_BCLK` / `I2S_LRC` / `I2S_DOUT` を実際に引き出せるピンに合わせる。
+
+## ライセンス
+
+[MIT License](./LICENSE) のもとで公開しています。
